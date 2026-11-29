@@ -60,7 +60,7 @@ export const teamMembers: TeamMember[] = [
     initials: "JV",
     role: "Desarrollador de software · Scrum Master",
     description:
-      "Estudiante de Ingeniería Civil en Informática en la Universidad Católica de Temuco, enfocado en desarrollo web full stack y análisis de datos. Construye aplicaciones con React y Node.js sobre PostgreSQL, y gestiona infraestructura como código con Terraform. Ha liderado equipos como Scrum Master, aportando organización y seguimiento a cada entrega.",
+      "Estudiante de Ingeniería Civil en Informática en la Universidad Católica de Temuco, enfocado en desarrollo web full stack y análisis de datos. Construye aplicaciones con React y Node.js sobre PostgreSQL, y gestiona infraestructura como código con Terraform. Ha liderado equipos como Scrum Master, coordinando la planificación, el seguimiento y las entregas de cada proyecto. Valora la comunicación clara con el cliente y las soluciones que responden a necesidades reales del negocio.",
     specialties: [
       "TypeScript",
       "React",
